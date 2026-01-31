@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-31T22:15:43 IST" name="Telecom API Test Suite" finished-at="2026-01-31T22:16:15 IST" duration-ms="31658">
+    <groups>
+    </groups>
+    <test started-at="2026-01-31T22:15:43 IST" name="API Tests" finished-at="2026-01-31T22:16:15 IST" duration-ms="31658">
+      <class name="tests.TelecomAPITest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.TelecomAPITest@58cbafc2]" started-at="2026-01-31T22:15:44 IST" name="setup" finished-at="2026-01-31T22:15:44 IST" duration-ms="341" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="T01_AddNewUser()[pri:1, instance:tests.TelecomAPITest@58cbafc2]" started-at="2026-01-31T22:15:44 IST" name="T01_AddNewUser" finished-at="2026-01-31T22:15:47 IST" duration-ms="3399" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- T01_AddNewUser -->
+        <test-method signature="T02_GetUserDetails()[pri:2, instance:tests.TelecomAPITest@58cbafc2]" started-at="2026-01-31T22:15:47 IST" name="T02_GetUserDetails" finished-at="2026-01-31T22:15:50 IST" duration-ms="2544" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- T02_GetUserDetails -->
+        <test-method signature="T03_UpdateUser()[pri:3, instance:tests.TelecomAPITest@58cbafc2]" started-at="2026-01-31T22:15:50 IST" name="T03_UpdateUser" finished-at="2026-01-31T22:15:52 IST" duration-ms="2538" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- T03_UpdateUser -->
+        <test-method signature="T04_UserLogin()[pri:4, instance:tests.TelecomAPITest@58cbafc2]" started-at="2026-01-31T22:15:52 IST" name="T04_UserLogin" finished-at="2026-01-31T22:15:54 IST" duration-ms="1491" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- T04_UserLogin -->
+        <test-method signature="T05_AddContact()[pri:5, instance:tests.TelecomAPITest@58cbafc2]" started-at="2026-01-31T22:15:54 IST" name="T05_AddContact" finished-at="2026-01-31T22:16:02 IST" duration-ms="8489" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- T05_AddContact -->
+        <test-method signature="T06_GetContactList()[pri:6, instance:tests.TelecomAPITest@58cbafc2]" started-at="2026-01-31T22:16:02 IST" name="T06_GetContactList" finished-at="2026-01-31T22:16:05 IST" duration-ms="2562" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- T06_GetContactList -->
+        <test-method signature="T07_GetContact()[pri:7, instance:tests.TelecomAPITest@58cbafc2]" started-at="2026-01-31T22:16:05 IST" name="T07_GetContact" finished-at="2026-01-31T22:16:09 IST" duration-ms="4495" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- T07_GetContact -->
+        <test-method signature="T08_UpdateContact_Full()[pri:8, instance:tests.TelecomAPITest@58cbafc2]" started-at="2026-01-31T22:16:09 IST" name="T08_UpdateContact_Full" finished-at="2026-01-31T22:16:11 IST" duration-ms="1567" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- T08_UpdateContact_Full -->
+        <test-method signature="T09_UpdateContact_Partial()[pri:9, instance:tests.TelecomAPITest@58cbafc2]" started-at="2026-01-31T22:16:11 IST" name="T09_UpdateContact_Partial" finished-at="2026-01-31T22:16:13 IST" duration-ms="1611" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- T09_UpdateContact_Partial -->
+        <test-method signature="T10_LogoutUser()[pri:10, instance:tests.TelecomAPITest@58cbafc2]" started-at="2026-01-31T22:16:13 IST" name="T10_LogoutUser" finished-at="2026-01-31T22:16:15 IST" duration-ms="2541" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- T10_LogoutUser -->
+      </class> <!-- tests.TelecomAPITest -->
+    </test> <!-- API Tests -->
+  </suite> <!-- Telecom API Test Suite -->
+</testng-results>
